@@ -38,4 +38,10 @@ Desenvolvimento frontend, integração com banco de dados e criação de aplica�
 
 ---
 
+## 📂 Projetos em destaque
+
+🚧 Em breve, novos projetos serão publicados aqui!
+
+Estou trabalhando para desenvolver aplicações utilizando JavaScript, React e Firebase.
+
 ⭐ Obrigado por visitar meu perfil!

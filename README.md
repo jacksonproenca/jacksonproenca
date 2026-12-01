@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**jacksonproenca/jacksonproenca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá! Eu sou Jackson 👋
 
-Here are some ideas to get you started:
+### Desenvolvedor em constante aprendizado
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou formado em Análise e Desenvolvimento de Sistemas.
+
+Estou aprimorando meus conhecimentos em programação e desenvolvimento web, criando projetos práticos e aprendendo novas tecnologias.
+
+## 🚀 Tecnologias que estou estudando
+
+- HTML5
+- CSS3
+- JavaScript
+- React
+- Firebase
+- Git e GitHub
+
+## 🎯 Meus objetivos
+
+- Desenvolver aplicações web.
+- Aprimorar minha lógica de programação.
+- Aprender desenvolvimento com React.
+- Construir projetos para meu portfólio.
+
+## 📚 Atualmente aprendendo
+
+Desenvolvimento frontend, integração com banco de dados e criação de aplicações web.
+
+---
+
+⭐ Obrigado por visitar meu perfil!
